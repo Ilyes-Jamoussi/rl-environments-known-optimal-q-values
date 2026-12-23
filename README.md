@@ -6,6 +6,9 @@ the value error, the overestimation and the regret of an agent can be measured e
 Code of the INF8250AE project report ([`report/main.pdf`](report/main.pdf)), Polytechnique
 Montréal, Fall 2026. Ilyes Jamoussi, Paul Besse, Félix Paille Dowell.
 
+**Main result.** On these environments, Double DQN removes the overestimation of DQN without
+measurably lowering the regret (18 settings, 20 seeds each).
+
 ## Install
 
 ```bash
