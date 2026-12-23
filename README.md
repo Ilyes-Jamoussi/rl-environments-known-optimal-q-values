@@ -1,6 +1,6 @@
-# knownq
+# RL Environments with Known Optimal Q-Values
 
-Gymnasium environments whose optimal action-value function Q* is known in closed form, so that
+`knownq` provides Gymnasium environments whose optimal action-value function Q* is known in closed form, so that
 the value error, the overestimation and the regret of an agent can be measured exactly.
 
 Code of the INF8250AE project report ([`report/main.pdf`](report/main.pdf)), Polytechnique
